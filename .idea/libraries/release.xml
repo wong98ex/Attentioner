@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="release">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/release/AttentionerLock-1.0.0-win-portable.zip!/" />
+      <root url="jar://$PROJECT_DIR$/release/AttentionerLock-2026.03.04-win-portable.zip!/" />
+      <root url="jar://$PROJECT_DIR$/release/AttentionerLock-2026.03.02-win-portable.zip!/" />
+      <root url="jar://$PROJECT_DIR$/release/AttentionerLock-2026.03.16-win-portable.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

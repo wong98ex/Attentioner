@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="744e4dc2-ec77-45b0-978b-85c673c2e0af" name="更改" comment="">
+      <change afterPath="$PROJECT_DIR$/.build/csc/AttentionerLock.exe" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.build/csc/CSCBEF290D2964E48DDAA488D613B96A8E.TMP" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.build/csc/CSCDA5098E2386F4E0190D5722CB5D4162D.TMP" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.build/csc/_test_nowin.exe" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CSCE2C7547D3814EB9A6294981B68AA260.TMP" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FocusLocker.ps1" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Run-AttentionerLock.bat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Start-FocusLocker.bat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/_compile_test.exe" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/app-source.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/app.ico" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/build-installer.ps1" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/build-win.ps1" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dist/AttentionerLock.exe" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/installer/AttentionerLock.iss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/publish-win.ps1" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/release/AttentionerLock-1.0.0-win-portable.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/release/AttentionerLock-1.0.0-win-portable.zip.sha256.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/release/AttentionerLock-1.0.0-win-portable_stage_20260225145055/AttentionerLock.exe" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/release/AttentionerLock-1.0.0-win-portable_stage_20260225145055/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/release/AttentionerLock-1.0.0-win-portable_stage_20260225145055/RELEASE-NOTES.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/release/AttentionerLock-1.0.0-win-portable_stage_20260225145055/Run-AttentionerLock.bat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/release/AttentionerLock-2026.03.02-win-portable.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/release/AttentionerLock-2026.03.02-win-portable.zip.sha256.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/release/AttentionerLock-2026.03.02-win-portable_stage_20260302152620/AttentionerLock.exe" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/release/AttentionerLock-2026.03.02-win-portable_stage_20260302152620/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/release/AttentionerLock-2026.03.02-win-portable_stage_20260302152620/RELEASE-NOTES.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/release/AttentionerLock-2026.03.02-win-portable_stage_20260302152620/Run-AttentionerLock.bat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/release/AttentionerLock-2026.03.04-setup-20260304190243.exe" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/release/AttentionerLock-2026.03.04-win-portable.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/release/AttentionerLock-2026.03.04-win-portable.zip.sha256.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/release/AttentionerLock-2026.03.16-setup-20260316152218.exe" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/release/AttentionerLock-2026.03.16-win-portable.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/release/AttentionerLock-2026.03.16-win-portable.zip.sha256.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/release/latest.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AttentionerLock/AppConfig.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AttentionerLock/AppVersionInfo.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AttentionerLock/AssemblyInfo.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AttentionerLock/ConfigStore.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AttentionerLock/FocusHistoryDialog.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AttentionerLock/FocusHistoryStore.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AttentionerLock/FocusSessionRecord.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AttentionerLock/FocusSummary.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AttentionerLock/FocusSummaryCalculator.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AttentionerLock/KeyboardInterceptor.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AttentionerLock/Localization.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AttentionerLock/LockOverlayForm.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AttentionerLock/Program.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AttentionerLock/SettingsForm.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AttentionerLock/TaskCompletionDialog.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AttentionerLock/TaskDailyRecord.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AttentionerLock/TaskDailyRecordStore.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AttentionerLock/TaskDailyStatus.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AttentionerLock/TaskDefinition.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AttentionerLock/TaskModeHelper.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AttentionerLock/TaskStore.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AttentionerLock/UpdateCheckResult.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AttentionerLock/UpdateService.cs" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="KubernetesApiPersistence"><![CDATA[{}]]></component>
+  <component name="KubernetesApiProvider"><![CDATA[{
+  "isMigrated": true
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 8
+}]]></component>
+  <component name="ProjectId" id="3B1LPcuEpLf7BxN8UAvuBRr467d" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "D:/javaworkspace/attentioner",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.26094.121" />
+        <option value="bundled-js-predefined-d6986cc7102b-b26f3e71634d-JavaScript-IU-251.26094.121" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="744e4dc2-ec77-45b0-978b-85c673c2e0af" name="更改" comment="" />
+      <created>1773651607041</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1773651607041</updated>
+      <workItem from="1773651608582" duration="23000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

@@ -1,0 +1,2 @@
+File: D:\javaworkspace\attentioner\release\AttentionerLock-1.0.0-win-portable.zip
+SHA256: 3A2195DD4412CBA2D86613A0C5FA159D7EF25DCC4E8A39028D38C71CD9DE9860

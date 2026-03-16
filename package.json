@@ -1,0 +1,12 @@
+{
+  "name": "attentioner",
+  "version": "1.0.0",
+  "description": "这是一个基于 **PowerShell + WinForms** 的 Windows 桌面锁定应用。",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
